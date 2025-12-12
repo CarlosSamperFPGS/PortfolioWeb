@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hazard | Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Logica de CSS y HTML -->
+    <input type="checkbox" id="theme-toggle" class="theme-checkbox">
+
+    <div class="app-wrapper">
+        <header class="header">
+            <div class="header-content">
+                <div class="brand">Hazard</div>
+                <nav class="nav">
+                    <a href="#inicio" class="nav-link">INICIO</a>
+                    <a href="#sobre-mi" class="nav-link">SOBRE MI</a>
+                    <a href="#proyectos" class="nav-link">PROYECTOS</a>
+                    <a href="#contacto" class="nav-link">CONTACTO</a>
+                    <label for="theme-toggle" class="theme-btn" aria-label="Cambiar modo">
+                        <span class="icon-sun">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <circle cx="12" cy="12" r="5"></circle>
+                                <line x1="12" y1="1" x2="12" y2="3"></line>
+                                <line x1="12" y1="21" x2="12" y2="23"></line>
+                                <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                                <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                                <line x1="1" y1="12" x2="3" y2="12"></line>
+                                <line x1="21" y1="12" x2="23" y2="12"></line>
+                                <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                                <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                            </svg>
+                        </span>
+                        <span class="icon-moon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                            </svg>
+                        </span>
+                    </label>
+                </nav>
+            </div>
+        </header>
+
+        <main>
+            <section id="inicio" class="hero-section">
+                <div class="container">
+                    <h1 class="hero-title">Hola, soy <span class="highlight">Carlos Samper</span> <span
+                            class="wave-emoji">👋</span></h1>
+                    <p class="hero-subtitle">Programador y Experto Informático. Soy un programador apasionado con
+                        experiencia variada en el entorno de la informática desde programación web con HTML y
+                        JavaScript a desarrollo de aplicaciones y proyectos con Phyton, Java, C++,...</p>
+                    <a href="#proyectos" class="cta-button">Ver Proyectos</a>
+                    <div class="social-links">
+                        <a href="#" class="social-btn" aria-label="LinkedIn">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path
+                                    d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z">
+                                </path>
+                                <rect x="2" y="9" width="4" height="12"></rect>
+                                <circle cx="4" cy="4" r="2"></circle>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-btn" aria-label="GitHub">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path
+                                    d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22">
+                                </path>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-btn" aria-label="X">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path d="M4 4l11.733 16h4.267l-11.733 -16z" />
+                                <path d="M4 20l6.768 -6.768m2.46 -2.46l6.772 -6.772" />
+                            </svg>
+                        </a>
+                        <a href="#" class="social-btn" aria-label="YouTube">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path
+                                    d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.33 29 29 0 0 0-.46-5.33z">
+                                </path>
+                                <polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </section>
+
+            <section id="sobre-mi" class="section">
+                <div class="container">
+                    <h2 class="section-title">Sobre Mí</h2>
+                    <div class="about-grid">
+                        <div class="about-column">
+                            <h3>Mis Skills</h3>
+                            <table class="skills-table">
+                                <thead>
+                                    <tr>
+                                        <th>Habilidad</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>HTML</td>
+                                    </tr>
+                                    <tr>
+                                        <td>CSS</td>
+                                    </tr>
+                                    <tr>
+                                        <td>JavaScript</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Python</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Java</td>
+                                    </tr>
+                                    <tr>
+                                        <td>C++</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <div class="about-column">
+                            <h3>Sobre Mí (Deep Dive)</h3>
+                            <p class="section-text" style="text-align: left; margin: 0;">
+                                <!-- Contenido pendiente -->
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="proyectos" class="section alt-bg">
+                <div class="proyectcontainer">
+                    <h2 class="section-title">Proyectos</h2>
+                    <div class="projects-grid">
+
+                        <article class="project-row">
+                            <div class="project-visual">
+                                <img src="https://placehold.co/600x400/202020/FFF?text=Image+Not+Found"
+                                    alt="Proyecto Alpha" class="project-img">
+                            </div>
+
+                            <div class="project-content">
+                                <div class="project-header">
+                                    <h3 class="project-title-badge">Proyecto Alpha</h3>
+                                    <span class="tech-badge">Python</span>
+                                </div>
+
+                                <p class="project-description">
+                                    Una exploración en diseño minimalista y funcionalidad pura. Algoritmos de
+                                    optimización integrados para mejorar el rendimiento en tiempo real.
+                                </p>
+
+                                <div class="project-actions">
+                                    <a href="#" class="action-btn github" target="_blank">
+                                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                                            stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                            stroke-linejoin="round">
+                                            <path
+                                                d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22">
+                                            </path>
+                                        </svg>
+                                        Code
+                                    </a>
+                                    <a href="#" class="action-btn live" target="_blank">
+                                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                                            stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                            stroke-linejoin="round">
+                                            <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                                            <polyline points="15 3 21 3 21 9"></polyline>
+                                            <line x1="10" y1="14" x2="21" y2="3"></line>
+                                        </svg>
+                                        Live Demo
+                                    </a>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="project-row">
+                            <div class="project-visual">
+                                <img src="https://placehold.co/600x400/202020/FFF?text=Image+Not+Found"
+                                    alt="Proyecto Beta" class="project-img">
+                            </div>
+                            <div class="project-content">
+                                <div class="project-header">
+                                    <h3 class="project-title-badge">E-Commerce App</h3>
+                                    <span class="tech-badge">React & Node</span>
+                                </div>
+                                <p class="project-description">
+                                    Solución completa de tienda online con pasarela de pagos, carrito persistente y
+                                    panel de administración dinámico.
+                                </p>
+                                <div class="project-actions">
+                                    <a href="#" class="action-btn github" target="_blank">
+                                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                                            stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                            stroke-linejoin="round">
+                                            <path
+                                                d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22">
+                                            </path>
+                                        </svg>
+                                        Code
+                                    </a>
+                                    <a href="#" class="action-btn live" target="_blank">
+                                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                                            stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                            stroke-linejoin="round">
+                                            <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                                            <polyline points="15 3 21 3 21 9"></polyline>
+                                            <line x1="10" y1="14" x2="21" y2="3"></line>
+                                        </svg>
+                                        Live Demo
+                                    </a>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="project-row">
+                            <div class="project-visual">
+                                <img src="https://placehold.co/600x400/202020/FFF?text=Image+Not+Found"
+                                    alt="Proyecto Gamma" class="project-img">
+                            </div>
+                            <div class="project-content">
+                                <div class="project-header">
+                                    <h3 class="project-title-badge">Portfolio V1</h3>
+                                    <span class="tech-badge">HTML/CSS</span>
+                                </div>
+                                <p class="project-description">
+                                    Primera versión de mi sitio personal, enfocado en animaciones CSS puras y estructura
+                                    semántica limpia.
+                                </p>
+                                <div class="project-actions">
+                                    <a href="#" class="action-btn github" target="_blank">
+                                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                                            stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                            stroke-linejoin="round">
+                                            <path
+                                                d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22">
+                                            </path>
+                                        </svg>
+                                        Code
+                                    </a>
+                                    <a href="#" class="action-btn live" target="_blank">
+                                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                                            stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                            stroke-linejoin="round">
+                                            <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                                            <polyline points="15 3 21 3 21 9"></polyline>
+                                            <line x1="10" y1="14" x2="21" y2="3"></line>
+                                        </svg>
+                                        Live Demo
+                                    </a>
+                                </div>
+                            </div>
+                        </article>
+
+                    </div>
+                    <!-- <h2 class="section-title">Proyectos</h2>
+                    <div class="projects-grid">
+                        <div class="project-card">
+                            <div class="card-image"></div>
+                            <div class="card-content">
+                                <h3>Proyecto Alpha</h3>
+                                <p>Una exploración en diseño minimalista y funcionalidad pura.</p>
+                            </div>
+                        </div>
+                        <div class="project-card">
+                            <div class="card-image"></div>
+                            <div class="card-content">
+                                <h3>Proyecto Beta</h3>
+                                <p>Solución e-commerce optimizada para conversión y velocidad.</p>
+                            </div>
+                        </div>
+                        <div class="project-card">
+                            <div class="card-image"></div>
+                            <div class="card-content">
+                                <h3>Proyecto Gamma</h3>
+                                <p>Aplicación web interactiva con animaciones fluidas.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        -->
+
+                    <section id="contacto" class="section">
+                        <div class="container">
+                            <h2 class="section-title">Contacto</h2>
+                            <p class="contact-text">¿Tienes una idea en mente? ¡Hablemos!</p>
+                            <form class="contact-form" action="#" method="POST">
+                                <div class="form-group">
+                                    <label for="nombre">Nombre</label>
+                                    <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="email">Email</label>
+                                    <input type="email" id="email" name="email" placeholder="tu@email.com" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="mensaje">Mensaje</label>
+                                    <textarea id="mensaje" name="mensaje" rows="4"
+                                        placeholder="Cuéntame sobre tu proyecto" required></textarea>
+                                </div>
+                                <button type="submit" class="submit-btn">Enviar</button>
+                            </form>
+                            <a href="mailto:contacto@hazard.com" class="contact-link">carlosjsamper@outlook.com</a>
+                        </div>
+                    </section>
+        </main>
+
+        <footer class="footer">
+            <p>&copy; 2025 Hazard. Todos los derechos reservados.</p>
+        </footer>
+    </div>
+</body>
+
+</html>
